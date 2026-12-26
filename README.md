@@ -41,7 +41,7 @@ macOS 小工具：按需整理「Apps」概览里少用的应用图标。
 无界面备用方案，源码在 [`scripts/`](scripts/)：
 
 ```bash
-git clone https://github.com/guo-ke1/shouna.git
+git clone https://github.com/shouna-app/shouna.git
 cd shouna
 bash scripts/run.sh install
 ```
