@@ -7,10 +7,7 @@ macOS 小工具：按需整理「Apps」概览里少用的应用图标。
 
 ## 下载
 
-任选其一（解压后均为「应用收纳.app」）：
-
-- 推荐：右侧 **[Releases](../../releases)** 里的 `Shouna-*.zip`
-- 或本仓库根目录的 `Shouna-*.zip`
+到右侧 **[Releases](../../releases)** 下载最新的 `Shouna-*.zip`（解压后为「应用收纳.app」）。
 
 ## 安装
 
