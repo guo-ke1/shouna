@@ -46,6 +46,7 @@ cd shouna
 bash scripts/run.sh install
 ```
 
+（私有仓内路径为 `bash distribute/scripts/run.sh …`。）  
 详见 [scripts/README.md](scripts/README.md)。  
 **不要**同时启用 GUI 后台与脚本后台。
 

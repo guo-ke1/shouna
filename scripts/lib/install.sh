@@ -1,6 +1,6 @@
 #!/bin/bash
-# @FilePath: scripts/lib/install.sh
-# 内部实现。对外请用: bash scripts/run.sh install
+# @FilePath: distribute/scripts/lib/install.sh
+# 内部实现。对外请用: bash distribute/scripts/run.sh install（公开仓则为 scripts/run.sh）
 # 优先用带图标的 Helper.app；无 GUI 产物时回退为 bash 循环（登录项可能显示为 sh）。
 set -euo pipefail
 
@@ -8,7 +8,12 @@ ROOT="$(cd "$(dirname "$0")" && pwd)"
 # shellcheck source=common.sh
 source "$ROOT/common.sh"
 
-REPO_ROOT="$(cd "$SCRIPTS_ROOT/.." && pwd)"
+# 仓库根：私有仓在 distribute/scripts 下需上两级；公开仓克隆根下为 scripts/ 上一级即可
+if [ -d "$SCRIPTS_ROOT/../../app" ] || [ -f "$SCRIPTS_ROOT/../../build.sh" ]; then
+  REPO_ROOT="$(cd "$SCRIPTS_ROOT/../.." && pwd)"
+else
+  REPO_ROOT="$(cd "$SCRIPTS_ROOT/.." && pwd)"
+fi
 HELPER_SRC="$REPO_ROOT/dist/Shouna.app/Contents/Helpers/ShounaHelper.app"
 HELPER_APP="$HOME/Applications/应用收纳后台.app"
 HELPER_EXEC="$HELPER_APP/Contents/MacOS/应用收纳后台"

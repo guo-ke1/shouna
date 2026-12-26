@@ -1,6 +1,6 @@
 #!/bin/bash
-# @FilePath: scripts/run.sh
-# scripts 唯一入口。用法见 README.md
+# @FilePath: distribute/scripts/run.sh
+# CLI 唯一入口。用法见 README.md
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")" && pwd)"

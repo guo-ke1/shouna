@@ -1,6 +1,6 @@
 #!/bin/bash
-# @FilePath: scripts/lib/hide-apps.sh
-# 内部实现。对外请用: bash scripts/run.sh {once|status|loop}
+# @FilePath: distribute/scripts/lib/hide-apps.sh
+# 内部实现。对外请用: bash distribute/scripts/run.sh {once|status|loop}
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")" && pwd)"

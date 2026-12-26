@@ -1,6 +1,6 @@
 #!/bin/bash
-# @FilePath: scripts/lib/uninstall.sh
-# 内部实现。对外请用: bash scripts/run.sh {uninstall|restore}
+# @FilePath: distribute/scripts/lib/uninstall.sh
+# 内部实现。对外请用: bash distribute/scripts/run.sh {uninstall|restore}
 # 不影响 GUI 的 com.shouna.rehide。
 set -euo pipefail
 

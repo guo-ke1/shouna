@@ -9,13 +9,14 @@
 ## 用法
 
 ```bash
-bash scripts/run.sh install      # 安装并启动后台维持
-bash scripts/run.sh status       # 查看状态
-bash scripts/run.sh once         # 只执行一次
-bash scripts/run.sh uninstall    # 停止后台
-bash scripts/run.sh restore      # 停止并恢复显示
-bash scripts/run.sh help
+# 公开仓克隆后：
+bash scripts/run.sh install
+
+# 本私有仓内：
+bash distribute/scripts/run.sh install
 ```
+
+其它命令：`status` / `once` / `uninstall` / `restore` / `help`。
 
 ## 后台说明
 

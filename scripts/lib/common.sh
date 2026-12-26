@@ -1,6 +1,7 @@
 #!/bin/bash
-# @FilePath: scripts/lib/common.sh
+# @FilePath: distribute/scripts/lib/common.sh
 # 共用常量与隐藏名单；由 lib 内脚本 source，勿单独执行。对外请用 ../run.sh。
+# CLI 唯一维护处：distribute/scripts/（公开仓根下亦为 scripts/）
 
 LSREG="/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Support/lsregister"
 LABEL="com.shouna.cli"
