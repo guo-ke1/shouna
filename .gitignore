@@ -2,6 +2,7 @@
 *.zip
 *.app/
 *.dmg
+scripts/logs/
 # assets/ 下的截图需要入库
 !assets/
 !assets/**

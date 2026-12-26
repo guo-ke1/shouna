@@ -3,7 +3,7 @@
 macOS 小工具：按需整理「Apps」概览里少用的应用图标。  
 **不卸载、不删除**本机文件，可随时改回。
 
-> 本仓库**只提供安装包下载**，不含源代码（闭源）。
+> **GUI 闭源**（安装包见 Releases）；**命令行脚本开源**（本仓 [`scripts/`](scripts/)，MIT）。
 
 ![主界面](assets/main-window.png)
 
@@ -23,11 +23,11 @@ macOS 小工具：按需整理「Apps」概览里少用的应用图标。
 - macOS 13 及以上
 - 建议从本机「应用程序」或 `~/Applications` 运行
 
-## 下载
+## 下载 GUI（闭源安装包）
 
 到右侧 **[Releases](../../releases)** 下载最新的 `Shouna-*.zip`（解压后为「应用收纳.app」）。
 
-## 安装
+### 安装
 
 1. 解压得到「应用收纳.app」
 2. 拖到「应用程序」文件夹（或 `~/Applications`）
@@ -36,10 +36,23 @@ macOS 小工具：按需整理「Apps」概览里少用的应用图标。
    - 或：系统设置 → 隐私与安全性 → 仍要打开
 4. 打开后按需开关整理；名单非空时会安装后台「应用收纳后台」以维持状态
 
+## 命令行脚本（开源）
+
+无界面备用方案，源码在 [`scripts/`](scripts/)：
+
+```bash
+git clone https://github.com/guo-ke1/shouna.git
+cd shouna
+bash scripts/run.sh install
+```
+
+详见 [scripts/README.md](scripts/README.md)。  
+**不要**同时启用 GUI 后台与脚本后台。
+
 ## 说明
 
-- 安装包为本地构建签名，**未经** Apple 公证；属正常现象，按上面步骤即可使用。
-- 系统大版本升级后若整理失效，重新打开应用点「刷新」或再装一版即可。
+- GUI 安装包为本地构建签名，**未经** Apple 公证；属正常现象，按上面步骤即可使用。
+- 系统大版本升级后若整理失效，打开 GUI 点「刷新」，或对脚本再执行 `install` / `once`。
 - 勿与其他同类后台同时开启。
 
 ## 反馈
