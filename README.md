@@ -3,7 +3,7 @@
 macOS 小工具：按需整理「Apps」概览里少用的应用图标。  
 **不卸载、不删除**本机文件，可随时改回。
 
-> **GUI 闭源**（安装包见 Releases）；**命令行脚本开源**（本仓 [`scripts/`](scripts/)，MIT）。
+> **GUI 闭源**（安装包见 Releases）；**命令行脚本开源**（[`scripts/`](scripts/)，许可见根目录 [`LICENSE`](LICENSE)）。
 
 ![主界面](assets/main-window.png)
 
